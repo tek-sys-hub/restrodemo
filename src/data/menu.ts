@@ -60,22 +60,6 @@ export const SIGNATURE_DISHES: SignatureDish[] = [
     alt: "Chocolate Lava Cake",
   },
   {
-    id: "smoked-choila",
-    name: "Smoked Haku Choila",
-    description: "Char-roasted Newari spiced cuts tossed with mustard oil, ginger, and herbs.",
-    price: "$13",
-    image: "/assets/dish-grilled-steak.jpg",
-    alt: "Smoked Haku Choila",
-  },
-  {
-    id: "truffle-pizza",
-    name: "Artisan Basil Pizza",
-    description: "Blistered wood-fired sourdough topped with rich tomato, mozzarella, and olive oil.",
-    price: "$18",
-    image: "/assets/dish-margherita-pizza.jpg",
-    alt: "Artisan Basil Pizza",
-  },
-  {
     id: "seared-filet",
     name: "Seared Filet Mignon",
     description: "Thick seared tenderloin served with roasted garlic, tomatoes, and rosemary.",

@@ -24,14 +24,10 @@ export function SignatureDishes({
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            setInView(true);
-          } else if (entry.boundingClientRect.top > 0) {
-            setInView(false);
-          }
+          setInView(entry.isIntersecting);
         });
       },
-      { threshold: 0.12 }
+      { threshold: 0.08 }
     );
 
     observer.observe(sec);
