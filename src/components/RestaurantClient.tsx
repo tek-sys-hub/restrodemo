@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { ContactSection } from "./ContactSection";
 import { Footer } from "./Footer";
 import { HeroSection } from "./HeroSection";
 import { LoadingScreen } from "./LoadingScreen";
@@ -72,6 +73,8 @@ export function RestaurantClient() {
         />
 
         <ReservationSection />
+
+        <ContactSection />
       </main>
 
       <Footer />

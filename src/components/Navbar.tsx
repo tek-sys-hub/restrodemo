@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { NAV_ITEMS } from "@/data/menu";
-import { CalendarIcon, ChefHatIcon } from "./Icons";
+import { ChefHatIcon } from "./Icons";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -13,14 +13,22 @@ export function Navbar() {
     function handleScroll() {
       setScrolled(window.scrollY > 36);
 
-      const scrollPos = window.scrollY + 140;
+      const atBottom =
+        window.scrollY + window.innerHeight >=
+        document.documentElement.scrollHeight - 40;
+      if (atBottom) {
+        setActiveId("contact");
+        return;
+      }
+
+      const triggerY = window.scrollY + window.innerHeight * 0.38;
       let current = "home";
 
       for (const item of NAV_ITEMS) {
         const el = document.getElementById(item.id);
         if (el) {
           const top = el.getBoundingClientRect().top + window.scrollY;
-          if (top <= scrollPos) {
+          if (top <= triggerY) {
             current = item.id;
           }
         }
@@ -63,7 +71,6 @@ export function Navbar() {
 
         <div className="header-actions">
           <a href="#reservation" className="btn-reserve-nav">
-            <CalendarIcon />
             <span>Reserve a Table</span>
           </a>
 

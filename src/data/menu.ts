@@ -21,7 +21,6 @@ export const NAV_ITEMS = [
   { label: "Home", href: "#home", id: "home" },
   { label: "About", href: "#about", id: "about" },
   { label: "Menu", href: "#menu", id: "menu" },
-  { label: "Gallery", href: "#gallery", id: "gallery" },
   { label: "Reservation", href: "#reservation", id: "reservation" },
   { label: "Contact", href: "#contact", id: "contact" },
 ] as const;
