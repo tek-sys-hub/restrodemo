@@ -62,7 +62,7 @@ export function Navbar() {
         </nav>
 
         <div className="header-actions">
-          <a href="#reservation" className="btn btn-outline-pill btn-reserve-nav">
+          <a href="#reservation" className="btn-reserve-nav">
             <CalendarIcon />
             <span>Reserve a Table</span>
           </a>
