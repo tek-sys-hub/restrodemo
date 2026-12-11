@@ -17,9 +17,9 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Newa Khaja Restaurant — Fine Dining & Warm Hospitality",
+  title: "Newa Khaja Restaurant   Fine Dining & Warm Hospitality",
   description:
-    "Newa Khaja Restaurant — A fine dining experience where great taste meets warm hospitality. Explore signature dishes and reserve your table.",
+    "Newa Khaja Restaurant   A fine dining experience where great taste meets warm hospitality. Explore signature dishes and reserve your table.",
 };
 
 export default function RootLayout({
@@ -36,4 +36,3 @@ export default function RootLayout({
     </html>
   );
 }
-

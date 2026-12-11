@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Newa Khaja Restaurant — Dark Fine-Dining Stylesheet (Next.js)
+   Newa Khaja Restaurant   Dark Fine-Dining Stylesheet (Next.js)
    ========================================================================== */
 
 :root {
@@ -39,7 +39,11 @@ html {
   scroll-behavior: smooth;
   background-color: var(--bg-obsidian);
   color: var(--text-ivory);
-  font-family: var(--font-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family:
+    var(--font-sans),
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
   -webkit-font-smoothing: antialiased;
   scrollbar-width: none;
   -ms-overflow-style: none;
@@ -84,21 +88,27 @@ button {
 }
 
 /* ==========================================================================
-   Intro Loading Screen — Leaf Color-Fill & In-Place Enlarge
+   Intro Loading Screen   Leaf Color-Fill & In-Place Enlarge
    ========================================================================== */
 
 .loading-screen {
   position: fixed;
   inset: 0;
   z-index: 280;
-  background: radial-gradient(circle at 48% 49%, #191512 0%, var(--bg-obsidian) 72%);
+  background: radial-gradient(
+    circle at 48% 49%,
+    #191512 0%,
+    var(--bg-obsidian) 72%
+  );
   display: flex;
   align-items: flex-end;
   justify-content: center;
   padding-bottom: 16vh;
   opacity: 1;
   visibility: visible;
-  transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), visibility 0.75s ease;
+  transition:
+    opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.75s ease;
 }
 
 .loading-screen.is-hidden {
@@ -154,7 +164,8 @@ button {
   align-items: center;
   justify-content: center;
   mix-blend-mode: lighten;
-  transform: translate3d(48vw, 49vh, 0) translate(-50%, -50%) scale(0.56) rotate(-12deg);
+  transform: translate3d(48vw, 49vh, 0) translate(-50%, -50%) scale(0.56)
+    rotate(-12deg);
 }
 
 .parallax-leaf.is-loading {
@@ -170,7 +181,11 @@ button {
   filter: grayscale(100%) brightness(0.32) contrast(1.2);
   opacity: 0.55;
   mask-image: radial-gradient(circle at center, #000 50%, transparent 82%);
-  -webkit-mask-image: radial-gradient(circle at center, #000 50%, transparent 82%);
+  -webkit-mask-image: radial-gradient(
+    circle at center,
+    #000 50%,
+    transparent 82%
+  );
   transition: opacity 0.5s ease;
 }
 
@@ -200,7 +215,11 @@ button {
   object-fit: contain;
   filter: drop-shadow(0 22px 42px rgba(0, 0, 0, 0.6));
   mask-image: radial-gradient(circle at center, #000 50%, transparent 82%);
-  -webkit-mask-image: radial-gradient(circle at center, #000 50%, transparent 82%);
+  -webkit-mask-image: radial-gradient(
+    circle at center,
+    #000 50%,
+    transparent 82%
+  );
 }
 
 /* ==========================================================================
@@ -227,11 +246,19 @@ button {
   display: inline-block;
   width: 34px;
   height: 1px;
-  background: linear-gradient(90deg, rgba(184, 152, 114, 0.15), rgba(184, 152, 114, 0.65));
+  background: linear-gradient(
+    90deg,
+    rgba(184, 152, 114, 0.15),
+    rgba(184, 152, 114, 0.65)
+  );
 }
 
 .eyebrow .eyebrow-rule:last-child {
-  background: linear-gradient(90deg, rgba(184, 152, 114, 0.65), rgba(184, 152, 114, 0.15));
+  background: linear-gradient(
+    90deg,
+    rgba(184, 152, 114, 0.65),
+    rgba(184, 152, 114, 0.15)
+  );
 }
 
 .section-title {
@@ -252,7 +279,11 @@ button {
   font-weight: 500;
   padding: 13px 28px;
   border-radius: var(--radius-pill);
-  transition: transform var(--transition-fast), background-color var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+  transition:
+    transform var(--transition-fast),
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast);
 }
 
 .btn:hover {
@@ -317,11 +348,21 @@ button {
   right: 0;
   z-index: 100;
   padding: 20px 0;
-  background: linear-gradient(180deg, rgba(12, 10, 9, 0.78) 0%, rgba(12, 10, 9, 0.35) 70%, transparent 100%);
+  background: linear-gradient(
+    180deg,
+    rgba(12, 10, 9, 0.78) 0%,
+    rgba(12, 10, 9, 0.35) 70%,
+    transparent 100%
+  );
   border-bottom: 1px solid rgba(243, 234, 224, 0.06);
   backdrop-filter: blur(8px);
   -webkit-backdrop-filter: blur(8px);
-  transition: background 0.3s ease, padding 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease, backdrop-filter 0.3s ease;
+  transition:
+    background 0.3s ease,
+    padding 0.3s ease,
+    border-color 0.3s ease,
+    box-shadow 0.3s ease,
+    backdrop-filter 0.3s ease;
 }
 
 .site-header.scrolled {
@@ -474,11 +515,13 @@ button {
   height: 1.5px;
   width: 100%;
   background: var(--text-ivory);
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
 }
 
 /* ==========================================================================
-   Hero Section — Structured Split Showcase
+   Hero Section   Structured Split Showcase
    ========================================================================== */
 
 .hero {
@@ -510,8 +553,18 @@ button {
   inset: 0;
   pointer-events: none;
   background:
-    radial-gradient(circle at 50% 45%, rgba(14, 12, 11, 0.15) 0%, rgba(14, 12, 11, 0.58) 78%),
-    linear-gradient(180deg, rgba(14, 12, 11, 0.45) 0%, transparent 22%, transparent 76%, var(--bg-charcoal) 100%);
+    radial-gradient(
+      circle at 50% 45%,
+      rgba(14, 12, 11, 0.15) 0%,
+      rgba(14, 12, 11, 0.58) 78%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(14, 12, 11, 0.45) 0%,
+      transparent 22%,
+      transparent 76%,
+      var(--bg-charcoal) 100%
+    );
 }
 
 .hero-split-grid {
@@ -830,7 +883,9 @@ button {
   height: 7px;
   border-radius: 999px;
   background: rgba(243, 234, 224, 0.24);
-  transition: width 0.3s ease, background-color 0.3s ease;
+  transition:
+    width 0.3s ease,
+    background-color 0.3s ease;
 }
 
 .hero-dot.active {
@@ -1041,13 +1096,19 @@ button {
   opacity: 0.95;
   filter: drop-shadow(0 12px 22px rgba(0, 0, 0, 0.55));
   mask-image: radial-gradient(circle at center, #000 54%, transparent 86%);
-  -webkit-mask-image: radial-gradient(circle at center, #000 54%, transparent 86%);
+  -webkit-mask-image: radial-gradient(
+    circle at center,
+    #000 54%,
+    transparent 86%
+  );
 }
 
 .polaroid {
   position: relative;
   cursor: pointer;
-  transition: transform var(--transition-smooth), z-index 0s;
+  transition:
+    transform var(--transition-smooth),
+    z-index 0s;
 }
 
 .polaroid-frame {
@@ -1090,7 +1151,7 @@ button {
 }
 
 /* ==========================================================================
-   Menu / Signature Dishes Section — Minimal Editorial Gallery
+   Menu / Signature Dishes Section   Minimal Editorial Gallery
    ========================================================================== */
 
 .menu-section {
@@ -1174,7 +1235,11 @@ button {
   text-align: left;
   padding: 28px 26px 34px;
   border-radius: 10px;
-  background: linear-gradient(160deg, rgba(28, 23, 20, 0.9) 0%, rgba(19, 16, 14, 0.86) 100%);
+  background: linear-gradient(
+    160deg,
+    rgba(28, 23, 20, 0.9) 0%,
+    rgba(19, 16, 14, 0.86) 100%
+  );
   backdrop-filter: blur(14px);
   -webkit-backdrop-filter: blur(14px);
   border: 1px solid rgba(243, 234, 224, 0.09);
@@ -1185,7 +1250,8 @@ button {
   transform: translate3d(0, 64px, 0);
   transition:
     opacity 1.35s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--card-i, 0) * 140ms),
-    transform 1.45s cubic-bezier(0.22, 1, 0.36, 1) calc(var(--card-i, 0) * 140ms),
+    transform 1.45s cubic-bezier(0.22, 1, 0.36, 1)
+      calc(var(--card-i, 0) * 140ms),
     border-color 0.25s ease,
     box-shadow 0.25s ease;
 }
@@ -1231,7 +1297,9 @@ button {
   overflow: hidden;
   border: 4px solid rgba(36, 30, 26, 0.96);
   box-shadow: 0 20px 42px rgba(0, 0, 0, 0.66);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
 }
 
 .dish-plate-card:hover .dish-plate-circle {
@@ -1360,8 +1428,19 @@ button {
   position: absolute;
   inset: 0;
   background:
-    linear-gradient(90deg, rgba(18, 16, 14, 0.08) 0%, rgba(18, 16, 14, 0.2) 55%, var(--bg-charcoal) 100%),
-    linear-gradient(180deg, rgba(18, 16, 14, 0.35) 0%, transparent 20%, transparent 80%, rgba(18, 16, 14, 0.65) 100%);
+    linear-gradient(
+      90deg,
+      rgba(18, 16, 14, 0.08) 0%,
+      rgba(18, 16, 14, 0.2) 55%,
+      var(--bg-charcoal) 100%
+    ),
+    linear-gradient(
+      180deg,
+      rgba(18, 16, 14, 0.35) 0%,
+      transparent 20%,
+      transparent 80%,
+      rgba(18, 16, 14, 0.65) 100%
+    );
 }
 
 .reservation-panel {
@@ -1437,7 +1516,10 @@ button {
   color: var(--text-muted);
   background: transparent;
   border: 1px solid rgba(243, 234, 224, 0.2);
-  transition: color var(--transition-fast), border-color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    color var(--transition-fast),
+    border-color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .place-pill:hover {
@@ -1819,7 +1901,7 @@ button {
 }
 
 /* ==========================================================================
-   Footer — 4-Column Editorial Layout
+   Footer   4-Column Editorial Layout
    ========================================================================== */
 
 .site-footer {
@@ -1979,7 +2061,10 @@ button {
   color: var(--text-ivory);
   background: rgba(255, 240, 225, 0.08);
   border: 1px solid rgba(243, 234, 224, 0.12);
-  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+  transition:
+    background-color var(--transition-fast),
+    border-color var(--transition-fast),
+    color var(--transition-fast);
 }
 
 .social-btn svg {
@@ -2085,7 +2170,9 @@ button {
   display: flex;
   align-items: center;
   justify-content: center;
-  transition: color var(--transition-fast), background-color var(--transition-fast);
+  transition:
+    color var(--transition-fast),
+    background-color var(--transition-fast);
 }
 
 .modal-close:hover {
@@ -2225,7 +2312,9 @@ button {
 .reveal {
   opacity: 0;
   transform: translateY(22px);
-  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  transition:
+    opacity 0.7s ease,
+    transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .reveal.visible {
@@ -2292,7 +2381,11 @@ button {
   }
 
   .reservation-media-fade {
-    background: linear-gradient(180deg, rgba(18, 16, 14, 0.15) 0%, var(--bg-charcoal) 100%);
+    background: linear-gradient(
+      180deg,
+      rgba(18, 16, 14, 0.15) 0%,
+      var(--bg-charcoal) 100%
+    );
   }
 
   .reservation-panel {
@@ -2316,7 +2409,9 @@ button {
     opacity: 0;
     pointer-events: none;
     transform: translateY(-10px);
-    transition: opacity 0.25s ease, transform 0.25s ease;
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
   }
 
   .main-nav.open {
@@ -2473,4 +2568,3 @@ button {
     padding: 32px 22px;
   }
 }
-

@@ -27,7 +27,7 @@ export function SignatureDishes({
           setInView(entry.isIntersecting);
         });
       },
-      { threshold: 0.08 }
+      { threshold: 0.08 },
     );
 
     observer.observe(sec);
@@ -61,7 +61,7 @@ export function SignatureDishes({
               className="dish-plate-card"
               style={{ "--card-i": idx } as CSSProperties}
               onClick={() =>
-                onOpenLightbox(dish.image, `${dish.name} — ${dish.price}`)
+                onOpenLightbox(dish.image, `${dish.name}   ${dish.price}`)
               }
             >
               <div className="dish-card-top">
@@ -74,12 +74,7 @@ export function SignatureDishes({
 
                 {/* Bigger Floating Circular Dish Plate */}
                 <div className="dish-plate-circle">
-                  <Image
-                    src={dish.image}
-                    alt={dish.alt}
-                    fill
-                    sizes="160px"
-                  />
+                  <Image src={dish.image} alt={dish.alt} fill sizes="160px" />
                 </div>
               </div>
 
