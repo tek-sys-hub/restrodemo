@@ -146,11 +146,11 @@ export function StorySection({
           <h2 className="section-title story-title">A Place for Food Lovers</h2>
 
           <p className="story-desc">
-            Newa Khaja Restaurant was born from a simple idea &mdash; to create a
-            cozy space where food, people and stories come together. From our
-            kitchen to your table, every dish is crafted with fresh seasonal
+            Newa Khaja Restaurant was born from a simple idea: to create a cozy
+            space where food, people and stories come together. From our kitchen
+            to your table, every dish is crafted with fresh seasonal
             ingredients, time-honored warmth, and unmistakable flavor. We serve
-            more than just meals &mdash; we serve unforgettable moments.
+            more than just meals, we serve unforgettable moments.
           </p>
 
           <button
